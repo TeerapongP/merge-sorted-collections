@@ -1,0 +1,29 @@
+{
+  "name": "merge-sorted-collections",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Merges three sorted collections into one ascending array without a sort function",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "start": "npm run build && node dist/main.js",
+    "test": "jest",
+    "test:cov": "jest --coverage"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "jest": {
+    "transform": {
+      "^.+\\.ts$": "ts-jest"
+    },
+    "testRegex": "test/.*\\.spec\\.ts$",
+    "testEnvironment": "node"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^22.20.8",
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.16",
+    "typescript": "5.9"
+  }
+}
